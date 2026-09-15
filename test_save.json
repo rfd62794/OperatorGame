@@ -3,7 +3,7 @@
   "deployments": [],
   "missions": [
     {
-      "id": "aa34b1fb-e6b6-4981-af11-de93c655b32c",
+      "id": "f453c927-0d36-49d2-bde1-851c5a18207a",
       "name": "Test Mission",
       "description": "High-priority contract from the Orbitals.",
       "tier": "Starter",
@@ -33,16 +33,16 @@
   "slimes": [
     {
       "genome": {
-        "id": "c444447e-ace6-46fd-9864-82df8007efd8",
+        "id": "f75c58c7-3d7a-4569-a1cb-d4852ea02701",
         "culture_alleles": {
           "dominant": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
             1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
             0.0,
             0.0
           ],
@@ -60,34 +60,34 @@
         },
         "base_hp": 1000.0,
         "base_atk": 100.0,
-        "base_spd": 6.699309,
+        "base_spd": 5.150137,
         "generation": 1,
         "parent_ids": null,
-        "curiosity": 0.7136988,
-        "energy": 0.99189675,
-        "affection": 0.12262118,
-        "shyness": 0.8904051,
+        "curiosity": 0.8354277,
+        "energy": 0.59940296,
+        "affection": 0.6040359,
+        "shyness": 0.84952873,
         "base_strength": 11,
-        "base_agility": 10,
-        "base_intelligence": 8,
-        "base_mind": 8,
-        "base_sensory": 8,
-        "base_tenacity": 11,
+        "base_agility": 11,
+        "base_intelligence": 11,
+        "base_mind": 11,
+        "base_sensory": 10,
+        "base_tenacity": 8,
         "shape": "Amorphous",
-        "body_size": "Medium",
-        "pattern": "Iridescent",
-        "accessory": "Crown",
+        "body_size": "Small",
+        "pattern": "Marbled",
+        "accessory": "Scar",
         "base_color": [
-          231,
-          121,
-          84
+          93,
+          147,
+          127
         ],
         "pattern_color": [
-          255,
-          68,
-          136
+          93,
+          165,
+          217
         ],
-        "frequency": 288.0,
+        "frequency": 256.0,
         "name": "Hero"
       },
       "level": 1,
@@ -517,8 +517,8 @@
     "tick_accum": 0.0,
     "startled_level": 0.05
   },
-  "last_upkeep_at": "2026-03-29T01:28:57.071200400Z",
-  "last_pool_refresh": "2026-03-29T01:28:57.071200800Z",
+  "last_upkeep_at": "2026-09-13T00:29:20.216555800Z",
+  "last_pool_refresh": "2026-09-13T00:29:20.216560600Z",
   "inventory": {
     "gear_pool": [],
     "biomass": 0,
@@ -533,7 +533,7 @@
   "logs_sub_tab": "MissionHistory",
   "combat_log": [
     {
-      "timestamp": 1774747737,
+      "timestamp": 1789259360,
       "message": "[Test Mission] ✅ VICTORY (+$$11000) — No single moment of brilliance — just relentless preparation paying off.",
       "outcome": "Victory"
     }
